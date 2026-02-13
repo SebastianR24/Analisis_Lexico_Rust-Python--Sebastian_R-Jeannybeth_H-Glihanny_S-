@@ -1,0 +1,23 @@
+REPORTE PARA: web_server.Dockerfile
+========================================
+TIPO            | VALOR
+----------------------------------------
+COMMENT         | # Servidor web estatico
+KEYWORD         | FROM
+STRING          |  nginx:alpine
+KEYWORD         | VOLUME
+STRING          |  /tmp
+KEYWORD         | COPY
+STRING          |  static-html-directory /usr/share/nginx/html
+KEYWORD         | EXPOSE
+STRING          |  80
+KEYWORD         | LABEL
+STRING          |  version "1.0"
+KEYWORD         | CMD
+STRING          |  ["nginx", "-g", "daemon off"]
+
+========================================
+RESUMEN DE INSTRUCCIONES:
+COMMENT: 1
+KEYWORD: 6
+STRING: 6

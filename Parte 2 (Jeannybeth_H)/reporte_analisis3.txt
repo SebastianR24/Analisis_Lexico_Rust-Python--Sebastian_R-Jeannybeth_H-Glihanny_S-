@@ -1,0 +1,23 @@
+REPORTE PARA: python_app.Dockerfile
+========================================
+TIPO            | VALOR
+----------------------------------------
+COMMENT         | # Dockerfile para Python
+KEYWORD         | FROM
+STRING          |  python:3.9
+KEYWORD         | WORKDIR
+STRING          |  /app
+KEYWORD         | COPY
+STRING          |  requirements.txt .
+KEYWORD         | RUN
+STRING          |  pip install -r requirements.txt
+KEYWORD         | COPY
+STRING          |  . .
+KEYWORD         | CMD
+STRING          |  ["python", "main.py"]
+
+========================================
+RESUMEN DE INSTRUCCIONES:
+COMMENT: 1
+KEYWORD: 6
+STRING: 6
